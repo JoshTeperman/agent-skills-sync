@@ -74,6 +74,10 @@ This skill merges three upstream sources into one skill that opens a PR and writ
 
 ## Change log
 
+### 2026-12-01 · #16
+
+- PATCH `SKILL.md`. Add "Never commit on or push to the default branch." to the Worktree paragraph.
+
 ### 2026-10-19 · #4
 
 - PATCH `SKILL.md`. Add Lauren Tan's `opening-a-pr.md` playbook to `metadata.credits`.

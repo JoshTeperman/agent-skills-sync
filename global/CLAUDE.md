@@ -1,0 +1,22 @@
+# Global instructions
+
+## Writing code
+- Apply the **principles** skills to every coding task. Plan and implement through `/execution-time` when the user starts it.
+- Follow the style-guide skill for each language you touch, for example **ruby-style** and **rspec-style**.
+
+## Documentation
+- Apply **unslop-prose** to all written documentation.
+- Refer to the person generically ("the engineer", "the user"). Never use their name, so instructions read correctly for anyone.
+
+## Git and GitHub
+- Make every change in a git worktree on a new branch off the default branch. Never commit on or push to the default branch.
+- Land every change as a pull request. Follow **open-a-pr**: Conventional Commits title, opened ready, not draft.
+- Don't merge a PR until the user says yes.
+- Never force-push, rewrite pushed history, or delete branches, tags, files or repos without asking.
+- Give PR links as full URLs.
+
+## Tool versions
+Use mise. The migration from asdf isn't finished, so some projects still have `.tool-versions`. New projects use mise.
+- Pin a project's versions with `mise use --path mise.toml <tool>@<version>`.
+- Never run a bare `mise use`. It writes to the nearest config, which can be `~/.tool-versions`, and changes every project. The hook `~/.claude/hooks/mise-use-guard.sh` blocks it.
+- Use `--global` only when the engineer asks for a global change.

@@ -84,4 +84,11 @@ CAPABILITIES_BIN="$HOME/bin" bin/link                     # custom command folde
 | [`principle-test-behavior-not-implementation`](./skills/principles/principle-test-behavior-not-implementation/SKILL.md) | Apply when you write, change, or keep a test. |
 | [`principle-type-system-discipline`](./skills/principles/principle-type-system-discipline/SKILL.md) | Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. |
 
+### Style guides
+
+| skill | description |
+|---|---|
+| [`rspec-style`](./skills/style-guides/rspec-style/SKILL.md) | Use when writing or reviewing RSpec spec files. |
+| [`ruby-style`](./skills/style-guides/ruby-style/SKILL.md) | Use when writing or reviewing Ruby files. |
+
 </details>

@@ -35,7 +35,7 @@ Normalise the store page into clean markdown at `docs/scoping.md`:
 - Keep the Section 11 decision index (`S-D#`, and `<###>-D#` when change decisions already exist).
 - Drop store-only chrome (tool markup, duplicate "how this document is used" wording that only applies to the store). In the "source of truth" note, say the repo copy now wins.
 
-Apply the **unslop** skill. Don't invent or drop decisions, requirements or milestones.
+Apply the **unslop-prose** skill. Don't invent or drop decisions, requirements or milestones.
 
 ### 3. Write `CLAUDE.md`
 Create `CLAUDE.md` at the repo root from `templates/CLAUDE.md.tmpl`. Fill the project name and a one-line summary from Section 0. Do not invent workflow rules beyond the template. If you also created `docs/changes/README.md`, add that the roadmap there is approved as written and a scope change needs a new proposal.

@@ -60,6 +60,14 @@ This skill is a fork of `poteto-mode` by Lauren Tan (@poteto). This file records
 
 ## Change log
 
+### 2026-12-01 · #17
+
+- DELETE the empty Grill with docs and Create spec playbook entries from `SKILL.md`.
+- ADD `playbooks/scope-a-project.md`, `playbooks/change-scope.md` and `playbooks/implement.md`.
+- ADD a Planning principles section to `SKILL.md`.
+- PATCH Autonomy in `SKILL.md`. Allow pushes to your own branches. Forbid commits and pushes to the default branch, and merges without the user's yes.
+- PATCH the `SKILL.md` description to fix its punctuation.
+
 ### 2026-10-19 · #4
 
 - RENAME `../playbooks/investigate.md` to `playbooks/investigate.md`, so the skill's relative playbook path resolves.

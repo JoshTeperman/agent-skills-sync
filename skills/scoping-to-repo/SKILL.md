@@ -20,7 +20,7 @@ Search for a page titled `Projects`. Find the child page named `<project-name>`,
 
 Confirm the doc is ready: planned spikes or MVPs are done (findings written back) or the user says to promote anyway. If it is not ready, stop.
 
-Identify the GitHub repo from the prompt, the appendix, or by asking. Inspect whatever already exists (a mid-scope spike may have created the repo ad-hoc) and work with that state. If there is no repo yet, create it only after the user confirms, then clone or init locally. Don't commit or push the scoping files unless the user asks.
+Identify the GitHub repo from the prompt, the appendix, or by asking. Inspect whatever already exists (a mid-scope spike may have created the repo ad-hoc) and work with that state. If there is no repo yet, create it only after the user confirms, then clone or init locally. Create a git worktree on a new branch off the default branch, usually `main`. Make every doc edit in that worktree.
 
 If `docs/scoping.md` or `CLAUDE.md` already exists, confirm before overwriting.
 
@@ -67,12 +67,15 @@ After the repo files are written, convert the Notion `scoping` page to a short s
 
 Preserve every child page and child database tag from the fetch. If the tool says children would be deleted, show the list and ask before retrying with `allow_deleting_content`. Never set that flag without confirmation.
 
-### 6. Report
-Paths written, change folders created, whether a changes README was added, store stub link, and that `docs/scoping.md` is now the source of truth. Say if nothing was committed or pushed.
+### 6. Open a PR
+Follow the **open-a-pr** skill. Open a ready PR, not a draft. Never commit on or push to `main` or `master`, and never merge without the user's yes.
+
+### 7. Report
+Paths written, change folders created, whether a changes README was added, store stub link, the PR URL, and that `docs/scoping.md` is now the source of truth.
 
 ## Guardrails
 - Don't invent requirements, decisions, milestones or dates.
 - Confirm before overwriting existing repo files or replacing the store `scoping` page.
 - Never delete supporting docs or child pages without confirmation.
-- Don't force-push, don't commit or push, and don't open a PR unless the user asks.
+- Make the doc edits in a separate git worktree on a new branch off the default branch. Open a ready PR. Never commit on or push to `main` or `master`, and never merge without the user's yes.
 - Don't edit the scoping template in the store.

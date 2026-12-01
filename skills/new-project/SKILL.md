@@ -26,7 +26,7 @@ Include in the project:
 - `decisions-log.md`: only if decisions exist. Per entry: date, decision, rationale.
 - One doc per existing plan, PRD, architecture doc, etc. from the conversation, in full.
 
-Apply the **unslop** skill to each line.
+Apply the **unslop-prose** skill to each line.
 
 **Name conventions generic.** Use "the user" or "the human" in imperatives, not the author's first name.
 

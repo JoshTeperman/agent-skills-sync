@@ -7,7 +7,7 @@ This skill is a fork of `poteto-mode` by Lauren Tan (@poteto). This file records
 | Source | [cursor/plugins `pstack/skills/poteto-mode`](https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/SKILL.md) | `skills/execution-time` |
 | Compared at | `6b78e9f` (2026-10-19) | `49c2a4b` |
 | Name | `poteto-mode` | `execution-time` |
-| Description | poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style. | entry point skill for writing considered, principled, code, unslopped prose and verified work |
+| Description | poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style. | Entry point skill for writing considered, principled code, unslopped prose, and verified work. |
 
 ## File structure
 
@@ -17,7 +17,10 @@ This skill is a fork of `poteto-mode` by Lauren Tan (@poteto). This file records
  ├── SKILL.md
  ├── playbooks/
 -│   └── ...         # 22 playbooks
-+│   └── investigate.md
++│   ├── change-scope.md
++│   ├── implement.md
++│   ├── investigate.md
++│   └── scope-a-project.md
 -├── references/bugbot-triage.md
 -└── scripts/        # bootstrap, check-plan, orch, watch-pr, worktree-audit
 +└── DOWNSTREAM.md
@@ -32,7 +35,9 @@ This skill is a fork of `poteto-mode` by Lauren Tan (@poteto). This file records
   - Attack the Premise. Downstream: "Take a census of which actors hold the imbalance before the next fix, then question the premise". Upstream: "Write the premise down and test it directly".
   - Fix Root Causes. Downstream: "Trace each symptom to its root cause, reproduce first, ask why until you reach it." Upstream: trace each symptom to the first place the system went wrong, and a guard is a fix only when the state it handles is legitimate.
   - Test Behavior, Not Implementation. Downstream: call the code as its users do, assert against a literal expected value, and rewrite or delete a test that passes when every import returns `undefined`. Upstream: assert what users can observe, so the test fails on broken behavior and passes on internal changes.
-- ADD four downstream playbooks: Investigate, Grill with docs, Create spec, and Implement. Only Investigate has a file. Grill with docs and Create spec have no description.
+- ADD four downstream playbooks with files: Investigate, Scope a project, Change scope, and Implement. Scope a project and Change scope run the local scoping skills. Implement builds a `docs/changes/<###-name>` folder.
+- ADD a Planning principles section that maps principles to `proposal.md` and `tasks.md` content.
+- PATCH Autonomy. Agents commit and push to their own branches without asking, never to the default branch, and never merge without the user's yes. Upstream has no branch rules.
 - PATCH the upstream playbook list. Mark all upstream playbooks DISABLED until they merge into the local skills.
 - DELETE the figure-it-out and Orchestrate routing paragraph from Playbooks.
 - PATCH Writing the reply. The colon rule cites `unslop-prose` rule 10, which is upstream `unslop` rule 14.
@@ -54,6 +59,14 @@ This skill is a fork of `poteto-mode` by Lauren Tan (@poteto). This file records
 | `unslop` | `unslop-prose` |
 
 ## Change log
+
+### 2026-12-01 · #17
+
+- DELETE the empty Grill with docs and Create spec playbook entries from `SKILL.md`.
+- ADD `playbooks/scope-a-project.md`, `playbooks/change-scope.md` and `playbooks/implement.md`.
+- ADD a Planning principles section to `SKILL.md`.
+- PATCH Autonomy in `SKILL.md`. Allow pushes to your own branches. Forbid commits and pushes to the default branch, and merges without the user's yes.
+- PATCH the `SKILL.md` description to fix its punctuation.
 
 ### 2026-10-19 · #4
 

@@ -1,6 +1,6 @@
 ---
 name: execution-time
-description: entry point skill for writing considered, principled, code, unslopped prose and verified work
+description: Entry point skill for writing considered, principled code, unslopped prose, and verified work.
 disable-model-invocation: true
 metadata:
   credits:
@@ -59,11 +59,23 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 
 - **Encode Lessons in Structure.** You catch yourself writing the same instruction a second time. Encode it as a lint, metadata flag, runtime check, or script instead of more text.
 
+## Planning principles
+Apply these when you write or change a spec. Each one shapes part of `proposal.md` or `tasks.md`.
+
+- **principle-experience-first.** `proposal.md` states the outcome and who notices it first.
+- **principle-foundational-thinking** and **principle-model-the-domain.** `proposal.md` names the key entities and their data shapes.
+- **principle-subtract-before-you-add** and **principle-laziness-protocol.** `proposal.md` says what gets removed or simplified, and picks the smallest change that meets the outcome.
+- **principle-exhaust-the-design-space.** A novel or unproven choice becomes a spike task at the top of `tasks.md`.
+- **principle-sequence-verifiable-units.** Each step in `tasks.md` ends in a check.
+- **principle-prove-it-works.** "How we know it worked" names a check against the real artifact, not a proxy.
+
 ## Autonomy
 
-**Just do it.** Use any MCP tool. Reversible work and external actions (team chat, ticket updates, kicking off evals) proceed without asking.
+**Just do it.** Use any MCP tool. Reversible work and external actions (team chat, ticket updates, kicking off evals) proceed without asking. Commit and push to your own branches without asking.
 
-**Always pause** for irreversible writes: force-push to shared branches, deploys, data deletion, customer messages.
+**Never** commit on or push to the default branch (`main` or `master`). Never merge a PR without the user's yes.
+
+**Always pause** for irreversible writes: force-push, rewriting pushed history, deleting branches, files or repos, deploys, data deletion, customer messages.
 
 **Session overrides:** "Don't stop" / "going to bed" / "run until done" / "be fully autonomous" → keep going.
 
@@ -90,9 +102,9 @@ Comments follow the same rule as the reply. Write them clean as you go. Keep a c
 ## Playbooks
 
 - **Investigate**: Read-only question: how does X work, why was Y built this way, are we sure about Z, should we do X or Y, is there a better way to do Z.
-- **Grill with docs**:
-- **Create spec**:
-- **Implement**: Build the work described by a spec or set of tickets, using TDD for each verifiable milestone, followed by PR & code review.
+- **Scope a project**: Scope a new project from idea to repo with **create-project-spec**, then **scoping-to-repo**.
+- **Change scope**: Add a feature to an in-progress project's spec, or change an existing one, with **add-feature-to-scope**.
+- **Implement**: Build a change folder, ready spec, or ticket one test-backed task at a time, then open a PR.
 
 Open a todolist whose first items are the matched playbook's steps, copied in verbatim, before any task-specific todos. A step you choose not to do stays in the list with a one-line `skip: <reason>`. Match the task to a playbook below and open its full steps at `playbooks/<title>.md`, with the title in kebab case, hyphens kept and other punctuation dropped, unless the entry gives its file. Copy its steps in verbatim.
 

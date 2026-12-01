@@ -15,9 +15,16 @@ Both descriptions are the same: "Layered technical-writing standard: Diátaxis s
 
 - PATCH frontmatter. Add `metadata.credits` for the upstream author.
 - ADD a `## Downstream` section above the title.
-
-The body is the same as upstream.
+- PATCH `SKILL.md`. Name the `unslop-prose` skill instead of `unslop`.
 
 ## Vocabulary
 
-The body refers to `unslop` by its upstream name. Downstream, that skill is `unslop-prose`.
+| Upstream | Downstream |
+|---|---|
+| `unslop` | `unslop-prose` |
+
+## Change log
+
+### 2026-12-01 · #17
+
+- PATCH `SKILL.md`. Name the `unslop-prose` skill instead of `unslop`.

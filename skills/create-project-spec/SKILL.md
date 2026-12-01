@@ -41,7 +41,7 @@ Start the tree at **Section 0** and **Section 1** only. Do not interview Section
 
 Always fill **Sections 9–11** once 0 and 1 are settled (and 2–8 are filled or marked N/A). Section 10 lists only milestones that apply, plus a spike/MVP row when exploration is still needed.
 
-Write settled rounds back to the `scoping` page as you go (`notion-update-page` `update_content`, smallest exact `old_str`). Keep every heading. For unused Sections 2–8, replace the section body (not the heading) with `N/A — <reason>`. Preserve child pages. Apply the **unslop** skill. Use "the user" or "the human" in imperatives, not the author's first name.
+Write settled rounds back to the `scoping` page as you go (`notion-update-page` `update_content`, smallest exact `old_str`). Keep every heading. For unused Sections 2–8, replace the section body (not the heading) with `N/A — <reason>`. Preserve child pages. Apply the **unslop-prose** skill. Use "the user" or "the human" in imperatives, not the author's first name.
 
 ### 5. Decisions, estimates, size
 - Number scoping decisions `S-D#` and record them in full in Section 11 (Decision Log & Index). Append only; mark superseded rows, do not delete them.

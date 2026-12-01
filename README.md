@@ -37,6 +37,7 @@ CAPABILITIES_BIN="$HOME/bin" bin/link                     # custom command folde
 
 | skill | description |
 |---|---|
+| [`add-feature-to-scope`](./skills/add-feature-to-scope/SKILL.md) | Add a feature to an in-progress project's spec, or change the scope of an existing one. |
 | [`agent-router`](./skills/agent-router/SKILL.md) | Triage and route new messages in the agent email inbox either as action items or knowledge to be sent directly to the knowledge agent. |
 | [`create-project-spec`](./skills/create-project-spec/SKILL.md) | Create and fill a project's scoping doc in the project store. |
 | [`create-skill`](./skills/create-skill/SKILL.md) | Create a PR to add new agent skill to local (current project) or global shared skills repository. |

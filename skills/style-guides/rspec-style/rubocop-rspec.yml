@@ -1,0 +1,19 @@
+plugins:
+  - rubocop-rspec
+
+RSpec/SpecFilePathFormat:
+  Enabled: true
+RSpec/LeadingSubject:
+  Enabled: true
+RSpec/NamedSubject:
+  Enabled: true
+RSpec/ContextWording:
+  Prefixes: [when, with, without]
+RSpec/MultipleExpectations:
+  Enabled: true
+RSpec/IteratedExpectation:
+  Enabled: false
+RSpec/MessageSpies:
+  EnforcedStyle: receive
+RSpec/StubbedMock:
+  Enabled: true

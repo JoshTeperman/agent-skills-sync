@@ -10,6 +10,7 @@
 
 ## Git and GitHub
 - Make every change in a git worktree on a new branch off the default branch. Never commit on or push to the default branch.
+- If a new worktree needs ignored files such as `vendor/bundle`, `node_modules`, or `.env`, copy only what it needs with copy-on-write so the copies share disk blocks. Use `cp -c -R` on macOS, which uses clonefile(2) on APFS, or `cp --reflink=auto -R` on Linux. `--reflink=auto` falls back to a normal copy where reflinks are unsupported. Never do a plain full copy.
 - Land every change as a pull request. Follow **open-a-pr**: Conventional Commits title, opened ready, not draft.
 - Don't merge a PR until the user says yes.
 - Never force-push, rewrite pushed history, or delete branches, tags, files or repos without asking.

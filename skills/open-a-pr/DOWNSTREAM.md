@@ -39,7 +39,7 @@ This skill merges three upstream sources into one skill that opens a PR and writ
 
 - PATCH PRs. `/deslop` from `cursor-team-kit` becomes `/deslop-code`, and `/unslop` becomes `/unslop-prose`. Drop "every layer except Diátaxis" from the `/technical-writing` instruction.
 - PATCH Titles. The example scopes `pstack` and `poteto-mode` become `Knowledge Vault` and `Math Tutor UI`, and scope can be "the area, project, or epic name".
-- PATCH Worktree. Drop "Subagents inherit it." Add "Never commit on or push to the default branch."
+- PATCH Worktree. Drop "Subagents inherit it." Add "Never commit on or push to the default branch." Add a copy-on-write rule for ignored files a worktree needs.
 - PATCH Descriptions. `## What changed` points to Visual Aids. `## Blast Radius` drops the line about the cost of leaving main red. `## Verification` drops the link to arena or swarm results and the ban on methodology and metric tables. Add `## Evidence` from `pr`.
 - PATCH Size and stacks and Readiness. Drop the Origin `--status open` and `origin pr ready` paths, and the reference to `playbooks/shipping.md`.
 
@@ -77,6 +77,7 @@ This skill merges three upstream sources into one skill that opens a PR and writ
 ### 2026-12-01 · #16
 
 - PATCH `SKILL.md`. Add "Never commit on or push to the default branch." to the Worktree paragraph.
+- PATCH `SKILL.md`. Add a copy-on-write rule for ignored files a worktree needs to the Worktree paragraph.
 
 ### 2026-10-19 · #4
 

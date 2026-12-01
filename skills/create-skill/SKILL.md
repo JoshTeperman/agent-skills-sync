@@ -29,7 +29,7 @@ Frontmatter:
 - description: Ask the user to describe the skill, it's purpose, and when it should trigger. Keep as one YAML scalar. Quote it or use `description: >-` with indented continuation lines when punctuation or wrapping requires it.
 - disable-model-invocation: `true` by default, set to `false` only if the user wants to allow the model or other workflows to trigger the skill.
 
-Apply the **unslop** skill to every line.
+Apply the **unslop-prose** skill to every line.
 
 Show the draft to the user and take feedback. Expect multiple iterations. Cut ruthlessly. A skill is not a manual.
 

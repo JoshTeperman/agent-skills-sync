@@ -50,6 +50,7 @@ CAPABILITIES_BIN="$HOME/bin" bin/link                     # custom command folde
 | [`new-project`](./skills/new-project/SKILL.md) | Create a new project in the project store from the current conversation. |
 | [`no-comments`](./skills/no-comments/SKILL.md) | Fix unnecessary comments, and offer encodings for claimed constraints. |
 | [`open-a-pr`](./skills/open-a-pr/SKILL.md) | Open a pull request. |
+| [`patch-commits`](./skills/patch-commits/SKILL.md) | Fold a fix into an earlier commit, or squash a sequential run at the tip. |
 | [`scoping-to-repo`](./skills/scoping-to-repo/SKILL.md) | Promote a ready project-store scoping page into a GitHub repo as the source of truth. |
 | [`technical-writing`](./skills/technical-writing/SKILL.md) | Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. |
 | [`unslop-prose`](./skills/unslop-prose/SKILL.md) | Cut AI tells from any writing. |

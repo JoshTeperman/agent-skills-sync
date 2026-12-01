@@ -4,6 +4,12 @@
 - Apply the **principles** skills to every coding task. Plan and implement through `/execution-time` when the user starts it.
 - Follow the style-guide skill for each language you touch, for example **ruby-style** and **rspec-style**.
 
+## Testing and checks
+- Run only the checks that cover the change: targeted tests, plus the lint or type check for the files you touched.
+- Don't rerun a check that already passed unless the code changed since that run.
+- Leave the full suite and the platform matrix to CI.
+- Run the full suite only when the user asks, there is no CI, or the change is cross-cutting.
+
 ## Documentation
 - Apply **unslop-prose** to all written documentation.
 - Refer to the person generically ("the engineer", "the user"). Never use their name, so instructions read correctly for anyone.

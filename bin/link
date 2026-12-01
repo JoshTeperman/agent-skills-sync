@@ -4,6 +4,7 @@
 # Targets: args, else $SKILLS_TARGETS (space-separated), else ~/.claude/skills.
 # Links every executable file directly inside capabilities/<name>/ into $CAPABILITIES_BIN (default ~/.local/bin).
 # The command name is the file name without its extension, with "_" replaced by "-".
+# Links global/CLAUDE.md to ~/.claude/CLAUDE.md and ~/.grok/AGENTS.md.
 set -euo pipefail
 
 REPO="$(cd "$(dirname "$0")/.." && pwd -P)"
@@ -19,6 +20,24 @@ TAB="$(printf '\t')"
 
 run() { echo "+ $*"; [ "$DRY" = 1 ] || "$@"; }
 warn() { echo "warning: $*" >&2; }
+
+link_file() {
+  src="$1"; dst="$2"; root="$3"
+  dstdir="$(dirname "$dst")"
+  [ -d "$dstdir" ] || run mkdir -p "$dstdir"
+  if [ -L "$dst" ]; then
+    cur="$(readlink "$dst")"
+    [ "$cur" = "$src" ] && return 0
+    case "$cur" in
+      "$root"/*) run ln -sfn "$src" "$dst" ;;
+      *) warn "$dst links elsewhere, skipping" ;;
+    esac
+  elif [ -e "$dst" ]; then
+    warn "$dst is not a link, skipping"
+  else
+    run ln -s "$src" "$dst"
+  fi
+}
 
 skill_entries() {
   find "$REPO/skills" -mindepth 2 -type f -name SKILL.md |
@@ -88,3 +107,9 @@ case ":$PATH:" in
   *":$BIN:"*) ;;
   *) [ -z "$commands" ] || warn "$BIN is not on PATH, so capability commands won't run by name" ;;
 esac
+
+GLOBAL="$REPO/global/CLAUDE.md"
+if [ -f "$GLOBAL" ]; then
+  link_file "$GLOBAL" "$HOME/.claude/CLAUDE.md" "$REPO/global"
+  link_file "$GLOBAL" "$HOME/.grok/AGENTS.md" "$REPO/global"
+fi

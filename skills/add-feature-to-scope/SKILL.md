@@ -35,6 +35,8 @@ Use the **grilling** skill until the change has the same level of detail as the 
 Summarise the change, its outcome, and how to verify success. Raise any unresolved questions and repeat until none are left.
 
 ### 5. Update the docs
+Create a git worktree on a new branch off the default branch, usually `main`. Make every doc edit in that worktree.
+
 Follow the doc conventions the project already uses.
 
 1. Record each decision in the change's `proposal.md` as `D1`, `D2`, and so on. Add each one to the scoping doc's decision index as `<###>-D#`.
@@ -47,7 +49,10 @@ Follow the doc conventions the project already uses.
 5. Update the scoping doc where the change alters its requirements or milestones.
 6. Leave implementation details and low-level technical choices to the implementing agent.
 
+### 6. Open a PR
+Follow the **open-a-pr** skill. Open a ready PR, not a draft. Never push to the default branch.
+
 ## Guardrails
 - Don't write code or edit files outside `docs/`.
 - Don't invent requirements, decisions, milestones or dates.
-- Don't commit, push, or open a PR unless the user asks.
+- Make the doc edits in a separate git worktree on a new branch off the default branch. Open a ready PR. Never push to the default branch.

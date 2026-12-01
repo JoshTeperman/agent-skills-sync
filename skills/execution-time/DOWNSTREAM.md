@@ -60,11 +60,6 @@ This skill is a fork of `poteto-mode` by Lauren Tan (@poteto). This file records
 
 ## Change log
 
-### 2026-12-01 · #9
-
-- ADD **Scope Checks to the Change** under Verification in the principles list.
-- PATCH `playbooks/implement.md`. Scope each task's checks with **principle-scope-checks-to-the-change**.
-
 ### 2026-12-01 · #17
 
 - DELETE the empty Grill with docs and Create spec playbook entries from `SKILL.md`.

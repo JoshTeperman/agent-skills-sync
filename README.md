@@ -53,7 +53,9 @@ CAPABILITIES_BIN="$HOME/bin" bin/link                     # custom command folde
 | [`no-comments`](./skills/no-comments/SKILL.md) | Fix unnecessary comments, and offer encodings for claimed constraints. |
 | [`open-a-pr`](./skills/open-a-pr/SKILL.md) | Open a pull request. |
 | [`patch-commits`](./skills/patch-commits/SKILL.md) | Fold a fix into an earlier commit, or squash a sequential run at the tip. |
+| [`reframe`](./skills/reframe/SKILL.md) | Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. |
 | [`scoping-to-repo`](./skills/scoping-to-repo/SKILL.md) | Promote a ready project-store scoping page into a GitHub repo as the source of truth. |
+| [`sharpen`](./skills/sharpen/SKILL.md) | Make a task deeper, not bigger, then rewrite the prompt. |
 | [`technical-writing`](./skills/technical-writing/SKILL.md) | Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. |
 | [`unslop-prose`](./skills/unslop-prose/SKILL.md) | Cut AI tells from any writing. |
 | [`youtube-transcript`](./skills/youtube-transcript/SKILL.md) | Fetch the transcript of a YouTube video from its captions. |

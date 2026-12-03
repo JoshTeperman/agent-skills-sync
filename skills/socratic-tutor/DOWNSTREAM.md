@@ -5,7 +5,7 @@ This skill is a fork of `socratic-tutor` by Jane Street Group, LLC. This file re
 | | Upstream | Downstream |
 |---|---|---|
 | Source | [janestreet/agent_skills `socratic-tutor`](https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md) | `skills/socratic-tutor` |
-| Compared at | `45a7e47` (2026-11-30) | |
+| Compared at | `45a7e47` (2026-11-30) | `e9cee5d` |
 | Name | `socratic-tutor` | `socratic-tutor` |
 | Files | `SKILL.md` | `SKILL.md`, `DOWNSTREAM.md`, `LICENSE.md` |
 
@@ -33,3 +33,11 @@ The body, from "# Socratic Tutor" onward, is the same as upstream.
 ## Upstream contribution policy
 
 Jane Street's README says the project does not accept pull requests that change the text of existing skills. Local changes stay in this copy and are not sent upstream.
+
+## Change log
+
+### 2026-12-03 · #22
+
+- ADD `SKILL.md`, `DOWNSTREAM.md`, and `LICENSE.md`. Fork of `socratic-tutor` from janestreet/agent_skills at `45a7e47`.
+- PATCH `SKILL.md` frontmatter. Add `metadata.credits`.
+- ADD a `## Downstream` section above the existing title.

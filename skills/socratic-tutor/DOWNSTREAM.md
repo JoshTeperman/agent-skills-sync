@@ -25,6 +25,7 @@ The skill text last changed in `7c6715c` (2026-11-03). Later commits on `master`
 ## Changes
 
 - PATCH frontmatter. Add `metadata.credits` for the upstream author.
+- PATCH frontmatter. Add `disable-model-invocation: true` so the skill is manual-only.
 - ADD a `## Downstream` section above the existing title.
 - ADD `LICENSE.md`. Upstream ships the MIT license at the repository root. Downstream keeps that notice next to the skill.
 
@@ -35,6 +36,10 @@ The body, from "# Socratic Tutor" onward, is the same as upstream.
 Jane Street's README says the project does not accept pull requests that change the text of existing skills. Local changes stay in this copy and are not sent upstream.
 
 ## Change log
+
+### 2026-12-04 · #22
+
+- PATCH `SKILL.md` frontmatter. Add `disable-model-invocation: true` so the skill is manual-only.
 
 ### 2026-12-03 · #22
 

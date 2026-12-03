@@ -54,6 +54,7 @@ CAPABILITIES_BIN="$HOME/bin" bin/link                     # custom command folde
 | [`open-a-pr`](./skills/open-a-pr/SKILL.md) | Open a pull request. |
 | [`patch-commits`](./skills/patch-commits/SKILL.md) | Fold a fix into an earlier commit, or squash a sequential run at the tip. |
 | [`scoping-to-repo`](./skills/scoping-to-repo/SKILL.md) | Promote a ready project-store scoping page into a GitHub repo as the source of truth. |
+| [`socratic-tutor`](./skills/socratic-tutor/SKILL.md) | Structured Socratic tutoring when the user asks to be taught, quizzed, or drilled to mastery on a topic. |
 | [`technical-writing`](./skills/technical-writing/SKILL.md) | Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. |
 | [`unslop-prose`](./skills/unslop-prose/SKILL.md) | Cut AI tells from any writing. |
 | [`youtube-transcript`](./skills/youtube-transcript/SKILL.md) | Fetch the transcript of a YouTube video from its captions. |
